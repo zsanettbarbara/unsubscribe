@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<title>UNSUBSCRIBE</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+<style>
+body {
+  margin: 0;
+  background: #000;
+  font-family: 'Playfair Display', serif;
+  color: #fff;
+  position: relative;
+}
+
+/* Neon háttérszövegek */
+.neon-text {
+  position: absolute;
+  font-size: 2.5rem;
+  color: #ff1a1a;
+  text-shadow:
+    0 0 8px #ff1a1a,
+    0 0 20px #ff1a1a,
+    0 0 35px #ff0000,
+    0 0 60px #ff0000,
+    0 0 80px #cc0000;
+  animation: flicker 2s infinite;
+  opacity: 0.35;
+  z-index: 0;
+}
+
+@keyframes flicker {
+  0%, 18%, 22%, 25%, 53%, 57%, 100% {
+    opacity: 0.35;
+  }
+  20%, 24%, 55% {
+    opacity: 0.15;
+  }
+}
+
+/* Konténer kártya */
+.container {
+  background-color: #d3d3d3;
+  color: #222;
+  border-radius: 15px;
+  padding: 30px;
+  max-width: 700px;
+  margin: 100px auto;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 25px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.gif-container img {
+  max-width: 100%;
+  border-radius: 8px;
+  margin: 20px 0;
+}
+
+iframe {
+  display: block;
+  margin: 20px auto 0;
+  width: 560px;
+  height: 315px;
+  border: none;
+  border-radius: 10px;
+}
+
+/* Neon szövegek pozíciói */
+.neon-text:nth-child(1) { top: 10%; left: 10%; }
+.neon-text:nth-child(2) { top: 20%; left: 70%; }
+.neon-text:nth-child(3) { top: 50%; left: 30%; }
+.neon-text:nth-child(4) { top: 65%; left: 80%; }
+.neon-text:nth-child(5) { top: 75%; left: 15%; }
+.neon-text:nth-child(6) { top: 35%; left: 50%; }
+</style>
+</head>
+<body>
+
+<!-- Háttér neon feliratok -->
+<div class="neon-text">don't go</div>
+<div class="neon-text">don't go</div>
+<div class="neon-text">don't go</div>
+<div class="neon-text">don't go</div>
+<div class="neon-text">don't go</div>
+<div class="neon-text">don't go</div>
+
+<!-- Fő tartalom -->
+<div class="container">
+  <h1>KÉRLEK NE HAGYJ EL SZERELMUSZ!</h1>
+  <img src="ne_hagyj_el.jpeg" alt="Ne hagyj el">
+  <div class="gif-container">
+    <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExanNtYWJucnk5bHFqbHFsM2F3Mnd6N3JkeHNsNDR3aGtqbjU3ZmdpaCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/SsjyaYH2gkNCE/giphy.gif" alt="Gif">
+  </div>
+  <iframe 
+    src="https://www.youtube.com/embed/L58lDForIqM?autoplay=1&loop=1&playlist=L58lDForIqM"
+    allow="autoplay">
+  </iframe>
+</div>
+
+</body>
+</html>
